@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="a11y_desc">Shows Oxri Island over every app and hides it while the control center or notification shade is open. It also reads lock-screen messages to show face / fingerprint results.</string>
+</resources>
